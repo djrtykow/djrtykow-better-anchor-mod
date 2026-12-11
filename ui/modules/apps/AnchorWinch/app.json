@@ -1,0 +1,20 @@
+{
+  "domElement": "<anchor-winch></anchor-winch>",
+  "name": "djrtykow's better anchor mod",
+  "types": [
+    "ui.apps.categories.vehicle_control"
+  ],
+  "description": "Winch panel: pick an anchor (tree, object or vehicle), attach, reel in and reel out, with cable length and tension readouts.",
+  "css": {
+    "left": "20px",
+    "top": "260px",
+    "width": "300px",
+    "height": "420px"
+  },
+  "author": "djrtykow",
+  "version": "0.1",
+  "directive": "anchorWinch",
+  "category": "Vehicle",
+  "isAuxiliary": false,
+  "interactive": "yes"
+}

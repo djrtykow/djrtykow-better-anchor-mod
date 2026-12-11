@@ -1,0 +1,17 @@
+{
+  "name": "Keyboard",
+  "bindings": [
+    {
+      "control": "alt shift w",
+      "action": "anchorWinch_togglePanel"
+    },
+    {
+      "control": "alt shift up",
+      "action": "anchorWinch_reelIn"
+    },
+    {
+      "control": "alt shift down",
+      "action": "anchorWinch_payOut"
+    }
+  ]
+}

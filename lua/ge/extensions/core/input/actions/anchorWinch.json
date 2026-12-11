@@ -1,0 +1,28 @@
+{
+ "anchorWinch_togglePanel": {
+  "cat": "gameplay",
+  "order": 900,
+  "ctx": "tlua",
+  "onDown": "if extensions.anchorWinch then extensions.anchorWinch.togglePanel() end",
+  "title": "Better anchor: open / close winch window",
+  "desc": "Opens the winch window and shows anchors; pick and attach with the mouse"
+ },
+ "anchorWinch_reelIn": {
+  "cat": "gameplay",
+  "order": 901,
+  "ctx": "tlua",
+  "onDown": "if extensions.anchorWinch then extensions.anchorWinch.reelIn(1) end",
+  "onUp": "if extensions.anchorWinch then extensions.anchorWinch.reelIn(0) end",
+  "title": "Better anchor: reel in (hold)",
+  "desc": "Pull the cable in while held"
+ },
+ "anchorWinch_payOut": {
+  "cat": "gameplay",
+  "order": 902,
+  "ctx": "tlua",
+  "onDown": "if extensions.anchorWinch then extensions.anchorWinch.payOut(1) end",
+  "onUp": "if extensions.anchorWinch then extensions.anchorWinch.payOut(0) end",
+  "title": "Better anchor: reel out (hold)",
+  "desc": "Let cable out while held"
+ }
+}

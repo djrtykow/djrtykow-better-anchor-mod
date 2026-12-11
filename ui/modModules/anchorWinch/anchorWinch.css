@@ -1,0 +1,77 @@
+/* Anchor Winch overlay panel */
+#aw-root { position: fixed; inset: 0; pointer-events: none; z-index: 10010;
+  font-family: "Overpass", "Noto Sans", "Segoe UI", sans-serif; color: #f2eeee; }
+#aw-root.aw-hidden { display: none; }
+.aw-card { position: absolute; right: 28px; top: 120px; width: 312px; box-sizing: border-box;
+  pointer-events: auto; padding: 0 0 10px; border-radius: 12px; overflow: hidden;
+  background: linear-gradient(160deg, rgba(18,18,18,0.97), rgba(6,6,6,0.97));
+  border: 1px solid rgba(214,40,40,0.45);
+  box-shadow: 0 14px 36px rgba(0,0,0,0.55), inset 0 1px rgba(255,255,255,0.05); user-select: none; }
+.aw-head { display: flex; align-items: center; gap: 10px; padding: 12px 12px 10px 14px; cursor: grab;
+  background: linear-gradient(90deg, rgba(214,40,40,0.16), rgba(214,40,40,0) 70%);
+  border-bottom: 1px solid rgba(214,40,40,0.18); }
+.aw-head svg { flex: 0 0 auto; }
+.aw-head-text { flex: 1 1 auto; min-width: 0; }
+.aw-eyebrow { font-size: 9px; font-weight: 800; letter-spacing: 0.08em; white-space: nowrap; color: #d62828; }
+.aw-title { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aw-chip { font-size: 10px; font-weight: 800; letter-spacing: 0.1em; padding: 4px 8px; border-radius: 20px;
+  background: #3a2a2a; color: #d8cfcf; }
+.aw-chip.ready { background: #1e1a1a; color: #bdb3b3; border: 1px solid #3a2a2a; }
+.aw-chip.choosing { background: rgba(214,40,40,0.22); color: #ff6b6b; }
+.aw-chip.taut { background: #d62828; color: #ffffff; }
+.aw-chip.slack { background: #1e1a1a; color: #bdb3b3; border: 1px dashed #6e1414; }
+.aw-chip.heavy { background: #ff3b3b; color: #0a0a0a; }
+.aw-chip.stalled { background: #ffffff; color: #c41e1e; animation: awPulse 0.8s infinite alternate; }
+.aw-chip.reeling { background: rgba(214,40,40,0.3); color: #ff8a8a; animation: awPulse 0.6s infinite alternate; }
+@keyframes awPulse { from { opacity: 1; } to { opacity: 0.55; } }
+.aw-x { border: 0; background: transparent; color: #9a8c8c; font-size: 18px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+.aw-x:hover { color: #fff; }
+.aw-sec { padding: 10px 14px 0; }
+.aw-label { font-size: 10px; font-weight: 800; letter-spacing: 0.16em; color: #9a8c8c; margin-bottom: 6px; text-transform: uppercase; }
+.aw-seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.aw-seg button { flex: 1 1 auto; padding: 6px 8px; font-size: 12px; border-radius: 6px; cursor: pointer;
+  background: #1e1a1a; color: #d0c6c6; border: 1px solid #332626; }
+.aw-seg button:hover { background: #2a2020; }
+.aw-seg button.on { background: rgba(214,40,40,0.2); border-color: #d62828; color: #ffd6d6; }
+.aw-list { max-height: 168px; overflow-y: auto; border-radius: 8px; background: rgba(0,0,0,0.22); border: 1px solid #2a1f1f; }
+.aw-item { display: flex; align-items: center; gap: 8px; padding: 7px 9px; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.04); font-size: 13px; }
+.aw-item:last-child { border-bottom: 0; }
+.aw-item:hover { background: rgba(255,255,255,0.05); }
+.aw-item.sel { background: rgba(214,40,40,0.16); box-shadow: inset 3px 0 #d62828; }
+.aw-item .aw-num { width: 16px; color: #9a8c8c; font-size: 11px; text-align: right; }
+.aw-item .aw-name { flex: 1 1 auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aw-item .aw-dist { color: #b8abab; font-variant-numeric: tabular-nums; font-size: 12px; }
+.aw-empty { padding: 10px; color: #9a8c8c; font-size: 12px; line-height: 1.4; }
+.aw-btn { display: block; width: 100%; margin-top: 8px; padding: 10px 8px; font-size: 13px; font-weight: 800;
+  letter-spacing: 0.08em; border-radius: 8px; cursor: pointer; border: 1px solid #3d2b2b; background: #1f1a1a; color: #f2eeee; }
+.aw-btn:hover { background: #2c2020; }
+.aw-btn:disabled { opacity: 0.4; cursor: default; }
+.aw-primary { background: linear-gradient(180deg, #d62828, #9e1616); color: #ffffff; border-color: #ff4d4d; }
+.aw-primary:hover { background: linear-gradient(180deg, #e63a3a, #a81818); }
+.aw-danger { background: #0a0a0a; border-color: #d62828; color: #ff5c5c; }
+.aw-danger:hover { background: rgba(214,40,40,0.22); }
+.aw-row { display: flex; gap: 6px; }
+.aw-row .aw-btn { flex: 1 1 0; }
+.aw-hold.active { background: linear-gradient(180deg, #ff3b3b, #c41e1e); border-color: #ff7a7a; color: #fff; }
+.aw-latch.on { background: rgba(214,40,40,0.28); border-color: #ff4d4d; color: #ffd6d6; }
+.aw-target { font-size: 12px; color: #b8abab; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aw-target b { color: #f2eeee; }
+.aw-gauges { display: flex; align-items: center; gap: 12px; }
+.aw-tiles { flex: 1 1 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.aw-tile { background: rgba(0,0,0,0.25); border: 1px solid #2a1f1f; border-radius: 8px; padding: 6px 8px; }
+.aw-tile small { display: block; font-size: 9px; font-weight: 800; letter-spacing: 0.16em; color: #9a8c8c; }
+.aw-tile strong { font-size: 17px; font-variant-numeric: tabular-nums; }
+.aw-tile strong span { font-size: 11px; color: #9a8c8c; margin-left: 2px; }
+.aw-tile.wide { grid-column: span 2; }
+.aw-load { position: relative; height: 8px; margin-top: 6px; border-radius: 4px; background: #1a1414; overflow: hidden; }
+.aw-load > div { height: 100%; width: 0; border-radius: 4px; background: linear-gradient(90deg, #6e1414, #d62828 70%, #ff4d4d); background-size: 312px 100%; transition: width 0.1s linear; }
+.aw-details { margin: 10px 14px 0; border-top: 1px solid rgba(214,40,40,0.18); padding-top: 8px; }
+.aw-details summary { cursor: pointer; font-size: 10px; font-weight: 800; letter-spacing: 0.16em; color: #9a8c8c; outline: none; }
+.aw-set { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: #d0c6c6; }
+.aw-set label { width: 74px; }
+.aw-set input[type=range] { flex: 1 1 auto; accent-color: #d62828; }
+.aw-set .aw-val { width: 64px; text-align: right; font-variant-numeric: tabular-nums; color: #f2eeee; }
+.aw-toggle { cursor: pointer; }
+.aw-toggle input { accent-color: #d62828; margin-right: 6px; }
+.aw-foot { margin: 10px 14px 0; font-size: 10px; color: #7a6a6a; letter-spacing: 0.04em; }
+.aw-foot kbd { font-family: inherit; background: #1e1a1a; border: 1px solid #3a2a2a; border-radius: 4px; padding: 1px 5px; color: #d0c6c6; }
