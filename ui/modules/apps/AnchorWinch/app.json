@@ -1,6 +1,6 @@
 {
   "domElement": "<anchor-winch></anchor-winch>",
-  "name": "djrtykow's better anchor mod",
+  "name": "Anchor mod",
   "types": [
     "ui.apps.categories.vehicle_control"
   ],

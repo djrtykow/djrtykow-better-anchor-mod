@@ -742,7 +742,7 @@ local function drawWindow()
     local idx = im[sc[1]]
     if idx then im.PushStyleColor2(idx, im.ImVec4(sc[2], sc[3], sc[4], sc[5])); pushed = pushed + 1 end
   end
-  if im.Begin("djrtykow's better anchor mod##anchorWinchWindow", ptrs.open, im.WindowFlags_NoCollapse) then
+  if im.Begin("Anchor mod##anchorWinchWindow", ptrs.open, im.WindowFlags_NoCollapse) then
     local owner = getPlayerVeh()
     local c = owner and cables[owner:getId()]
     local winHeld = 0
@@ -1092,7 +1092,7 @@ local function onClientEndMission()
 end
 
 local function onExtensionLoaded()
-  log("I", logTag, "djrtykow's better anchor mod v0.7 loaded")
+  log("I", logTag, "djrtykow's better anchor mod v0.7.1 loaded")
 end
 
 M.onExtensionLoaded = onExtensionLoaded

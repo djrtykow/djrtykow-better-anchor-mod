@@ -25,7 +25,7 @@ const AW_HTML = `
 <div class="aw-card" id="aw-card">
   <div class="aw-head" id="aw-head">
     ${AW_ICONS.hook}
-    <div class="aw-head-text"><div class="aw-eyebrow">DJRTYKOW'S BETTER ANCHOR MOD</div><div class="aw-title" id="aw-title">Winch</div></div>
+    <div class="aw-head-text"><div class="aw-eyebrow">ANCHOR MOD</div><div class="aw-title" id="aw-title">Winch</div></div>
     <span class="aw-chip" id="aw-chip">READY</span>
     <button class="aw-x" id="aw-close" title="Close">&times;</button>
   </div>
@@ -76,7 +76,7 @@ function awMount($rootScope) {
   if (!document.getElementById('aw-css')) {
     const link = document.createElement('link')
     link.id = 'aw-css'; link.rel = 'stylesheet'; link.type = 'text/css'
-    link.href = '/ui/modModules/anchorWinch/anchorWinch.css?v=4'
+    link.href = '/ui/modModules/anchorWinch/anchorWinch.css?v=5'
     document.head.appendChild(link)
   }
   const root = document.createElement('div')

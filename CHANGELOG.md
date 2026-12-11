@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.1
+
+* In-game name shortened to "Anchor mod" (panel header, fallback window, app list, Controls) so it no longer runs behind other items in menus.
+
 ## v0.7
 
 * Works alongside RLS Career Overhaul: the on-foot walking character is never used as a winch vehicle or offered as an anchor.
