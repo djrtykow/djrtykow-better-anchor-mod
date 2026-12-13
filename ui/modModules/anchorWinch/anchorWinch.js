@@ -76,7 +76,7 @@ function awMount($rootScope) {
   if (!document.getElementById('aw-css')) {
     const link = document.createElement('link')
     link.id = 'aw-css'; link.rel = 'stylesheet'; link.type = 'text/css'
-    link.href = '/ui/modModules/anchorWinch/anchorWinch.css?v=5'
+    link.href = '/ui/modModules/anchorWinch/anchorWinch.css?v=6'
     document.head.appendChild(link)
   }
   const root = document.createElement('div')
@@ -159,7 +159,7 @@ function awMount($rootScope) {
     if (!state.hasVehicle) { chipTxt = 'NO VEHICLE' }
     else if (!attached) { chip = 'choosing'; chipTxt = 'CHOOSE' }
     else if (state.stalled) { chip = 'stalled'; chipTxt = 'STALLED' }
-    else if (state.reel) { chip = 'reeling'; chipTxt = state.reel > 0 ? 'REELING IN' : 'PAYING OUT' }
+    else if (state.reel) { chip = 'reeling'; chipTxt = state.reel > 0 ? 'REELING IN' : 'REELING OUT' }
     else if (state.slack) { chip = 'slack'; chipTxt = 'SLACK' }
     else if ((state.loadRatio || 0) > 0.8) { chip = 'heavy'; chipTxt = 'HEAVY' }
     else { chip = 'taut'; chipTxt = 'TAUT' }

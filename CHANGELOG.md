@@ -2,6 +2,8 @@
 
 ## v0.7.1
 
+* The towed vehicle assist checkbox no longer squeezes its label into a narrow column.
+* The status chip now says REELING OUT instead of PAYING OUT.
 * In-game name shortened to "Anchor mod" (panel header, fallback window, app list, Controls) so it no longer runs behind other items in menus.
 
 ## v0.7

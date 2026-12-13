@@ -18,6 +18,10 @@ Tested on BeamNG.drive 0.39 (Windows), in Freeroam and alongside the RLS Career 
 * **Wire rope visuals:** galvanized steel rope with visible strands, thimble eyes, crimped ferrules and a zinc slip hook with a latch. On trees and objects the rope wraps round as a loop.
 * **Red and black overlay panel:** drag it anywhere. It has a status chip, an anchor list with distances, a drum gauge, readouts for cable out, gap and load, and settings. An ImGui window takes over if the overlay can't load.
 
+![The Anchor mod panel: picking an anchor (left) and hooked up, reeling in (right)](docs/panel.png)
+
+*The panel while picking an anchor (left) and while hooked up and reeling in (right). These show the mod's own panel code filled with sample values.*
+
 In game, the mod shows up under the short name **Anchor mod** (panel, window, app list and Controls).
 
 ## Install
